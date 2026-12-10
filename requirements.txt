@@ -1,0 +1,12 @@
+numpy==2.2.3
+pandas==2.2.3
+scikit-learn==1.6.1
+joblib==1.5.3
+fastapi==0.135.1
+uvicorn==0.41.0
+pydantic==2.11.7
+httpx==0.28.1
+requests==2.32.4
+gradio==6.8.0
+python-dotenv==1.2.2
+boto3==1.37.38
