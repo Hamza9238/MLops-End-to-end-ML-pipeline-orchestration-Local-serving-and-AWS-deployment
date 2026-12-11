@@ -108,4 +108,4 @@ python client/test_client.py --base-url http://<EC2_PUBLIC_IP>:8000
 ```
 
 3. **AWS Lambda Proxy:** Create a Python 3.12/3.13 Lambda function using `aws/lambda_function.py`, set environment variable `EC2_API_URL=http://<EC2_PUBLIC_IP>:8000`, enable a Function URL (auth type `NONE`), and test with `curl`.
-4. **Mandatory Teardown:** Delete the SageMaker Serverless Endpoint, disable/delete the Lambda Function URL, and stop/terminate the EC2 instance after capturing all screenshots.
+
